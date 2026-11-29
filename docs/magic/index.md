@@ -105,6 +105,7 @@ These are the books that I would like to add to my collection:
 | **Effective Card Magic** | Bill Simon | Card Magic | 1952 | |
 | **The Art of Close-up Magic Volume 1** | Lewis Ganson | Close-up Magic | 1967 | |
 | **The Art of Close-up Magic Volume 2** | Lewis Ganson | Close-up Magic | 1969 | |
+| **Learn Magic: The Magician's Basic Tricks Explained Step-by-step in 20 Simple Lessons** | Henry Hay | General Magic | 1976 | A beginner's guide to foundational magic and sleights. |
 | **The Doc and His Deck** | Jacob Taub | Card Magic | 1976 | |
 | **Revelations** | Dai Vernon | Card Magic | 1984 | |
 | **The Vernon Chronicles -- Volume 1 -- The Lost Inner Secrets** | Dai Vernon | Card Magic | 1987 | |
@@ -123,7 +124,9 @@ These are the books that I would like to add to my collection:
 | **Ultimate Secrets of Card Magic** | Dai Vernon | Card Magic | 1995 | |
 | **21 Century Card Magic** | James Swain | Card Magic | 1999 | |
 | **Card File Two** | Jerry Mentzer | Card Magic | 2000 | |
+| **Pure Effect** | Darren Brown | Mentalism | 2000 | Practical techniques for making routines feel natural and captivating.|
 | **Scams & Fantasies with Cards** | Darwin Ortiz | Card Magic | 2002 | |
+| **The Book of Secrets: Lessons for Progressive Conjuring** | John Carney | General Magic | 2002 | Close-up and stage routines with other essays. |
 | **52 Memories** | Jack Parker | Card Magic | 2007 | |
 | **Scripting Magic Volume 1** | Pete McCabe | Magic show scripting | 2007 | |
 | **Revelation** | Dai Vernon | Card Manipulation | 2008 | Annotated study of The Expert at the Card Table. |
@@ -133,10 +136,14 @@ These are the books that I would like to add to my collection:
 | **Scripting Magic Volume 2** | Pete McCabe | Magic show scripting | 2017 | |
 | **Less is More** | Benjamin Earl | Card Magic | 2017 | |
 | **Pure Imagination** | John Campbell | Card Magic | 2018 | |
+| **Repertoire** | Asi Wind | General Magic | 2018 | Refined sleight-of-hand, memorized deck work and stage mentalism. |
 | **Gambling Sleight of Hand Volume 1** | Steve Forte | Card Magic | 2020 | |
 | **Gambling Sleight of Hand Volume 2** | Steve Forte | Card Magic | 2020 | |
 | **Encore** | John Graham | Card Magic | 2021 | 18-minute multiple selection act. |
+| **Before We Begin** | John Graham | Pre-show Work | 2021 | Pre-show work, psychological framing, and audience management. |
+| **Sleights and Insights** | John Carney | General Magic | 2021 | Close-up and stage routines with essays on craetive problem solving. |
 | **52 Explorations** | Jack Parker | Card Magic | 2022 | |
+| **Magic Between Friends** | Asi Wind & John Graham | Close-up Magic | 2023 | Blends close-up and parlor magic with performance philosophy. |
 | **Mentalissimo** | John Bannon | Mentalism Card Magic | 2023 | |
 | **High Caliber** | John Bannon | Mentalism Card Magic | 2023 | |
 | **Subtle Card Creations of Nick Trost (Vol 1)** | Nick Trost | Card Magic | 2023 | |
@@ -146,9 +153,12 @@ These are the books that I would like to add to my collection:
 | **Subtle Card Creations of Nick Trost (Vol 5)** | Nick Trost | Card Magic | 2023 | |
 | **Subtle Card Creations of Nick Trost (Vol 6)** | Nick Trost | Card Magic | 2023 | |
 | **13 Steps to Mentalism** | Corinda | Mentalism | 2023 | |
+| **Repertoire II** | Asi Wind | General Magic | 2025 | Refined sleight-of-hand, memorized deck work and stage mentalism. |
 | **The Principles of Destruction** | Ben Seidman | Magic show construction | 2025 | |
+| **Second Wind** | Asi Wind | Classic Magic | 2025 | Takes classic, self-working beginner tricks and layers them with modern twists. |
 | **Marlo's Magazines (6 Volume Set)** | Ed Marlo | Card magic routines, moves, and sleights | 2025 | |
 | **More Drawing Room Deceptions** | Guy Hollingworth | Card Magic | 2026 | |
+| **Strolling For Dollars** | Jason Bird | Magic Business | 2026 | Making money with magic. |
 
 ---
 
