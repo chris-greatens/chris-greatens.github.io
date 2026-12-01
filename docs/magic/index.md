@@ -40,6 +40,7 @@ A catalog of my study materials on sleight of hand, mentalism, and the theory of
 | **The Magic Book: The Complete Beginner's Guide to Anytime, Anywhere, Sleight-of-Hand Magic** | Harry Lorayne | Card Magic | 1977 | High-energy, impromptu card magic. |
 | **Arch Triumphs** | Jon Racherbaumer | Card magic | 1978 | Book dedicated to the trick that fooled Houdini. | 
 | **Self-Working Mental Magic** | Karl Fulves | Mentalism | 1979 | Mind-reading without the sleights. |
+| **Marlo without Tears** | Jon Racherbaumer | Card Magic | 1983 | Collection of Marlo's card magic that emphasizes subtlety, psychological cunning, and streamlined mechanics. |
 | **More Self-Working Card Tricks** | Karl Fulves | Self-Working | 1984 | Further no-sleight exploration. |
 | **M.I.N.T. (Vol 1)** | Edward Marlo | Card Magic | 1988 | Routines, techniques, and slights from The New Tops magazine. |
 | **Cruel Tricks for Dear Friends** | Penn & Teller | Comedy Magic | 1989 | Edgy, prank-style magic. |
@@ -75,7 +76,7 @@ A catalog of my study materials on sleight of hand, mentalism, and the theory of
 | **The Final Cut** | Ed Marlo | Card Magic | 2019 | A collection of works from one of the legends. Part III of the series. |
 | **Stage by Stage** | John Graham | Magic Show Structure | 2021 | A collection of essays to transition from up close to stage magic shows. |
 | **How Magicians Think** | Joshua Jay | History/Theory | 2021 | A look behind the curtain of the craft. |
-| **Letters from Juan (Vol 1)** | Juan Tamariz | Psychology | 2023 | Direct lessons from the Master. |
+| **[Letters from Juan (Vol 1)](/magic/letters-from-juan-vol-1)** | Juan Tamariz | Psychology | 2023 | Direct lessons from the Master. |
 | **Letters from Juan (Vol 2)** | Juan Tamariz | Psychology | 2023 | Direct lessons from the Master. |
 | **Letters from Juan (Vol 3)** | Juan Tamariz | Psychology | 2023 | Direct lessons from the Master. |
 | **Letters from Juan (Vol 4)** | Juan Tamariz | Psychology | 2023 | Direct lessons from the Master. |
