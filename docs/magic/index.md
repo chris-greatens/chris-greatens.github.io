@@ -76,6 +76,7 @@ A catalog of my study materials on sleight of hand, mentalism, and the theory of
 | **The Final Cut** | Ed Marlo | Card Magic | 2019 | A collection of works from one of the legends. Part III of the series. |
 | **Stage by Stage** | John Graham | Magic Show Structure | 2021 | A collection of essays to transition from up close to stage magic shows. |
 | **How Magicians Think** | Joshua Jay | History/Theory | 2021 | A look behind the curtain of the craft. |
+| **Sleights and Insights** | John Carney | General Magic | 2021 | Close-up and stage routines with essays on craetive problem solving. |
 | **[Letters from Juan (Vol 1)](/magic/letters-from-juan-vol-1)** | Juan Tamariz | Psychology | 2023 | Direct lessons from the Master. |
 | **Letters from Juan (Vol 2)** | Juan Tamariz | Psychology | 2023 | Direct lessons from the Master. |
 | **Letters from Juan (Vol 3)** | Juan Tamariz | Psychology | 2023 | Direct lessons from the Master. |
@@ -86,12 +87,14 @@ A catalog of my study materials on sleight of hand, mentalism, and the theory of
 | **Topping the Deck: The Perfect Move** | Jamy Ian Swiss | Card Magic | 2023 | Focused on this one move. |
 | **Totally Out of Control (Supreme MME Edition)** | Chris Kenner | General Magic | 2023 | 40 hard-hitting card, coin, and rope routines. |
 | **Afterglow: The Anytime Act** | John Graham | Card Magic | 2024 | Magic set performed with a borrowed, shuffled deck of cards. |
+| **Carpenter's Conceptions: The Innovative Magic of Jack Carpenter** | Jamie Masterson | Card Magic | 2024 | 35 previously unpublished routines and sleights. | 
 | **The Particle System** | Joshua Jay | Card Magic | 2025 | Joshua's take on memorized deck magic. |
 | **The Paper Engine: 20th Anniversary Edition** | Aaron Fisher | Advanced Card Magic | 2025 | An advanced guide to master-level sleight of hand card magic. |
 | **Dear Mr. Fantasy** | John Bannon | Card Magic | 2026 | Card tricks performed with unprepared decks. |
 | **How Did You Do That?** | Asi Wind | Card Magic | 2026 | Book of magic that anyone can do. |
 | **Unexpected Card Book** | Ed Marlo | Card Magic | 2026 | Intermediate to advanced card magic and sleights -- Volume 0 of the Marlo Magazines. |
 | **Drawing Room Deceptions (Expanded Edition)** | Guy Hollingworth | Card Magic | 2026 | Highly technical, visually stunning sleight-of-hand card routines. |
+| **Dai Vernon's Select Secrets** | Dai Vernon | Close-up Magic | 2026 | Redesigned limited-edition reprint of Vernon's classic booklet. |
 
 # Books of my desire
 
@@ -121,11 +124,13 @@ These are the books that I would like to add to my collection:
 | **Semi-Automatic Card Tricks (Vol 10)** | Steve Beam | Self-Working | 1993 | High-IQ self-working magic. |
 | **Semi-Automatic Card Tricks (Vol 11)** | Steve Beam | Self-Working | 1993 | High-IQ self-working magic. |
 | **Semi-Automatic Card Tricks (Vol 12)** | Steve Beam | Self-Working | 1993 | High-IQ self-working magic. |
+| **The Dai Vernon Book of Magic**| Lewis Ganson | Close-up Magic | 1994 | Foundational close-up and parlor sleight-of-hand routines. |
 | **Cardshark** | Darwin Ortiz | Card Magic | 1995 | |
 | **Ultimate Secrets of Card Magic** | Dai Vernon | Card Magic | 1995 | |
 | **21 Century Card Magic** | James Swain | Card Magic | 1999 | |
 | **Card File Two** | Jerry Mentzer | Card Magic | 2000 | |
 | **Pure Effect** | Darren Brown | Mentalism | 2000 | Practical techniques for making routines feel natural and captivating.|
+| **Shattering Illusions** | Jamy Ian Swiss | Magic Theory | 2002 | Essays on magic, ethics, history, and performance. |
 | **Scams & Fantasies with Cards** | Darwin Ortiz | Card Magic | 2002 | |
 | **The Book of Secrets: Lessons for Progressive Conjuring** | John Carney | General Magic | 2002 | Close-up and stage routines with other essays. |
 | **52 Memories** | Jack Parker | Card Magic | 2007 | |
@@ -133,16 +138,18 @@ These are the books that I would like to add to my collection:
 | **Revelation** | Dai Vernon | Card Manipulation | 2008 | Annotated study of The Expert at the Card Table. |
 | **The Magic of Fred Robinson** | Peter Duffie | Card Magic | 2009 | |
 | **Del Ray: America's Foremost** | John Moehring | Card Magic | 2010 | |
+| **Devious Standards** | Jamy Ian Swiss | Magic Theory | 2011 | Essays on routine construction and performance standards.|
 | **Lessons in Card Mastery** | Darwin Ortiz | Card Magic | 2012 | |
 | **Scripting Magic Volume 2** | Pete McCabe | Magic show scripting | 2017 | |
 | **Less is More** | Benjamin Earl | Card Magic | 2017 | |
+| **Preserving Mystery** | Jamy Ian Swiss | Magic Theory | 2017 | Essays on sleight study, repetoire, and history. |
 | **Pure Imagination** | John Campbell | Card Magic | 2018 | |
 | **Repertoire** | Asi Wind | General Magic | 2018 | Refined sleight-of-hand, memorized deck work and stage mentalism. |
 | **Gambling Sleight of Hand Volume 1** | Steve Forte | Card Magic | 2020 | |
 | **Gambling Sleight of Hand Volume 2** | Steve Forte | Card Magic | 2020 | |
+| **The Conjurer's Conundrum** | Jamy Ian Swiss | Magic & Skepticism | 2020 | Essays on magic, science, and skepticism. |
 | **Encore** | John Graham | Card Magic | 2021 | 18-minute multiple selection act. |
 | **Before We Begin** | John Graham | Pre-show Work | 2021 | Pre-show work, psychological framing, and audience management. |
-| **Sleights and Insights** | John Carney | General Magic | 2021 | Close-up and stage routines with essays on craetive problem solving. |
 | **52 Explorations** | Jack Parker | Card Magic | 2022 | |
 | **Magic Between Friends** | Asi Wind & John Graham | Close-up Magic | 2023 | Blends close-up and parlor magic with performance philosophy. |
 | **Mentalissimo** | John Bannon | Mentalism Card Magic | 2023 | |
@@ -154,6 +161,9 @@ These are the books that I would like to add to my collection:
 | **Subtle Card Creations of Nick Trost (Vol 5)** | Nick Trost | Card Magic | 2023 | |
 | **Subtle Card Creations of Nick Trost (Vol 6)** | Nick Trost | Card Magic | 2023 | |
 | **13 Steps to Mentalism** | Corinda | Mentalism | 2023 | |
+| **The Definitive Sankey: Volume 1** | Andi Gladwin and Joshua Jay | Close-up Magic | 2023 | Comprehensive anthology of practical close-up magic. |
+| **The Definitive Sankey: Volume 2** | Andi Gladwin and Joshua Jay | Close-up Magic | 2023 | Comprehensive anthology of practical close-up magic. |
+| **The Definitive Sankey: Volume 3** | Andi Gladwin and Joshua Jay | Close-up Magic | 2023 | Comprehensive anthology of practical close-up magic. |
 | **Repertoire II** | Asi Wind | General Magic | 2025 | Refined sleight-of-hand, memorized deck work and stage mentalism. |
 | **The Principles of Destruction** | Ben Seidman | Magic show construction | 2025 | |
 | **Second Wind** | Asi Wind | Classic Magic | 2025 | Takes classic, self-working beginner tricks and layers them with modern twists. |
