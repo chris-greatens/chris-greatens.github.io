@@ -35,7 +35,7 @@ A catalog of my study materials on sleight of hand, mentalism, and the theory of
 | **Close-up Card Magic** | Harry Lorayne | Card Magic | 1962 | High-energy, impromptu card magic. |
 | **Magic and Showmanship** | Henning Nelms | Theory/Presentation | 1969 | Essential guide to acting and stagecraft. |
 | **Card Mastery** | Michael MacDougall | Card Magic | 1975 | Techniques used by gambling cheats. |
-| **Magic With Cards** | Frank Garcia & George Schindler | Card Magic | 1975 | Over 100 easy-to-perform card tricks. |
+| **[Magic With Cards](/magic/magic-with-cards)** | Frank Garcia & George Schindler | Card Magic | 1975 | Over 100 easy-to-perform card tricks. |
 | **Self-Working Card Tricks** | Karl Fulves | Self-Working | 1976 | Reliable, no-sleight miracles. |
 | **The Magic Book: The Complete Beginner's Guide to Anytime, Anywhere, Sleight-of-Hand Magic** | Harry Lorayne | Card Magic | 1977 | High-energy, impromptu card magic. |
 | **Arch Triumphs** | Jon Racherbaumer | Card magic | 1978 | Book dedicated to the trick that fooled Houdini. | 
@@ -151,6 +151,7 @@ These are the books that I would like to add to my collection:
 | **Encore** | John Graham | Card Magic | 2021 | 18-minute multiple selection act. |
 | **Before We Begin** | John Graham | Pre-show Work | 2021 | Pre-show work, psychological framing, and audience management. |
 | **52 Explorations** | Jack Parker | Card Magic | 2022 | |
+| **David Roth's Expert Coin Magic** | Richard Kaufman | 2022 | Definitive guide to modern sleight-of-hand coin magic. |
 | **Magic Between Friends** | Asi Wind & John Graham | Close-up Magic | 2023 | Blends close-up and parlor magic with performance philosophy. |
 | **Mentalissimo** | John Bannon | Mentalism Card Magic | 2023 | |
 | **High Caliber** | John Bannon | Mentalism Card Magic | 2023 | |

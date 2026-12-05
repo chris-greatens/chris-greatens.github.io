@@ -1,10 +1,10 @@
 #### layout: default
-title: Letters from Juan (Vol 1)
+title: Letters from Juan (Vol 1) -- The Secrets of ... Juan Tamariz
 author: Juan Tamariz
 year: 2023
 category: Psychology
 
-#### Letters from Juan (Vol 1)
+#### Letters from Juan (Vol 1) -- The Secrets of ... Juan Tamariz
 
 * **Author:** Juan Tamariz
 * **Published:** 2023
@@ -14,15 +14,13 @@ Direct lessons from the Master covering performance psychology, misdirection, an
 
 #### Table of Contents & Routine Index
 
-Chapter / SectionPagesTitle / RoutineDescriptionDifficultySleights RequiredTags
-**Chapter 1**
-7-8**Letter from Juan**Essay on eliminating false solutions in the spectator's mind.N/ANonetheory, psychology
-**Chapter 2**
-25–38**Neither Blind Nor Stupid**Four-ace assembly where the spectators shuffle the deck themselves.BeginnerNone (Faro optional)card magic, self-working
-**Chapter 3**
-39–52**Double Crossing the Gaze**Techniques for directing attention during a coin vanish.IntermediateClassic Palm, French Dropcoin magic, sleight of hand
+| Chapter / Section | Pages | Title / Routine | Description | Difficulty | Sleights Required | Tags |
+|---|---|---|---|---|---|---|
+| **Letter from Juan** | 7–8 | **Letter from Juan** | Essay on eliminating false solutions in the spectator's mind. | N/A | None | theory, psychology |
+| **The Shovel** | 9–12 | **The Shovel** | Ace of spaces is used to turn over the selected card. | Intermediate | Double Lift, Card Force | card magic |
+| **Color Separation Finale (A Beautiful Ending for a Mnemonica Routine)** | 13–17 | **Color Separation Finale (A Beautiful Ending for a Mnemonica Routine)** |  | Stacked Deck |  | card magic |
+| **The Rainbow Knife (A Stand-up Knife Routine)** | 18–31 | **The Rainbow Knife (A Stand-up Knife Routine)** |  |  |  | card magic |
+| **Pure Olive Oil and Water** | 32–41 | **Pure Olive Oil and Water** |  |  |  | card magic |
+
 
 #### Personal Notes & Practice Log
-
-* **Standout material:** *Neither Blind Nor Stupid* is great for casual settings with a borrowed deck.
-* **To study next:** Re-read the notes on timing in Chapter 3.
