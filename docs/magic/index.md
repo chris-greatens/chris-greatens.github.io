@@ -38,14 +38,14 @@ A catalog of my study materials on sleight of hand, mentalism, and the theory of
 | **[Magic With Cards](/magic/magic-with-cards)** | Frank Garcia & George Schindler | Card Magic | 1975 | Over 100 easy-to-perform card tricks. |
 | **Self-Working Card Tricks** | Karl Fulves | Self-Working | 1976 | Reliable, no-sleight miracles. |
 | **The Magic Book: The Complete Beginner's Guide to Anytime, Anywhere, Sleight-of-Hand Magic** | Harry Lorayne | Card Magic | 1977 | High-energy, impromptu card magic. |
-| **Arch Triumphs** | Jon Racherbaumer | Card magic | 1978 | Book dedicated to the trick that fooled Houdini. | 
+| **Arch Triumphs** | Jon Racherbaumer | Card magic | 1978 | Book dedicated to the trick that fooled Houdini. |
 | **Self-Working Mental Magic** | Karl Fulves | Mentalism | 1979 | Mind-reading without the sleights. |
 | **Marlo without Tears** | Jon Racherbaumer | Card Magic | 1983 | Collection of Marlo's card magic that emphasizes subtlety, psychological cunning, and streamlined mechanics. |
 | **More Self-Working Card Tricks** | Karl Fulves | Self-Working | 1984 | Further no-sleight exploration. |
 | **M.I.N.T. (Vol 1)** | Edward Marlo | Card Magic | 1988 | Routines, techniques, and slights from The New Tops magazine. |
 | **Cruel Tricks for Dear Friends** | Penn & Teller | Comedy Magic | 1989 | Edgy, prank-style magic. |
-| **The Vernon Chronicles -- Volume 2 -- Most Lost Inner Secrets** | Dai Vernon | Card Magic | 1989 | |
-| **The Vernon Chronicles -- Volume 4 -- He Fooled Houdini** | Dai Vernon | Card Magic | 1989 | |
+| **The Vernon Chronicles -- Volume 2 -- Most Lost Inner Secrets** | Dai Vernon | Card Magic | 1989 |  |
+| **The Vernon Chronicles -- Volume 4 -- He Fooled Houdini** | Dai Vernon | Card Magic | 1989 |  |
 | **John Carney's Carneycopia** | Stephen Minch | Close-up Magic | 1991 | Table-side entertainment. |
 | **How to Play with Your Food** | Penn & Teller | Kitchen Magic | 1992 | Table-side entertainment. |
 | **Semi-Automatic Card Tricks (Vol 1)** | Steve Beam | Self-Working | 1993 | High-IQ self-working magic. |
@@ -60,7 +60,7 @@ A catalog of my study materials on sleight of hand, mentalism, and the theory of
 | **Card College Vol. 5** | Roberto Giobbi | Card Magic | 1995 | The systematic modern curriculum. |
 | **M.I.N.T. (Vol 2)** | Edward Marlo | Card Magic | 1995 | Routines, techniques, and slights from The New Tops magazine. |
 | **Mark Wilson's Course in Magic** | Mark Wilson | General Magic | 1995 | The "Encyclopedia" of magic. |
-| **Miracles with Cards** | James Swain | Card Magic | 1996 | |
+| **Miracles with Cards** | James Swain | Card Magic | 1996 |  |
 | **The Card Magic of Nick Trost** | Nick Trost | Card Magic | 1997 | Over 100 card magic tricks. |
 | **Digital Effects: The Magic of Joe Mogar** | Steve Beam | Thimble Magic | 1997 | Innovative, visual thinble magic routines. |
 | **Tricks with Your Head** | Mac King | Comedy/Parlor | 2002 | Hilarious and practical routines. |
@@ -87,7 +87,7 @@ A catalog of my study materials on sleight of hand, mentalism, and the theory of
 | **Topping the Deck: The Perfect Move** | Jamy Ian Swiss | Card Magic | 2023 | Focused on this one move. |
 | **Totally Out of Control (Supreme MME Edition)** | Chris Kenner | General Magic | 2023 | 40 hard-hitting card, coin, and rope routines. |
 | **Afterglow: The Anytime Act** | John Graham | Card Magic | 2024 | Magic set performed with a borrowed, shuffled deck of cards. |
-| **Carpenter's Conceptions: The Innovative Magic of Jack Carpenter** | Jamie Masterson | Card Magic | 2024 | 35 previously unpublished routines and sleights. | 
+| **Carpenter's Conceptions: The Innovative Magic of Jack Carpenter** | Jamie Masterson | Card Magic | 2024 | 35 previously unpublished routines and sleights. |
 | **The Particle System** | Joshua Jay | Card Magic | 2025 | Joshua's take on memorized deck magic. |
 | **The Paper Engine: 20th Anniversary Edition** | Aaron Fisher | Advanced Card Magic | 2025 | An advanced guide to master-level sleight of hand card magic. |
 | **Dear Mr. Fantasy** | John Bannon | Card Magic | 2026 | Card tricks performed with unprepared decks. |
@@ -102,21 +102,21 @@ These are the books that I would like to add to my collection:
 
 | Title | Author | Type of Magic | Year | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| **The Magician's Handbook** | P.T. Selbit | General Magic | 1901 | |
-| **Tarbell Course in Magic (Volume 7)** | Harlen Tarbell  | Foundational Magic | 1927 | |
-| **Tarbell Course in Magic (Volume 8)** | Harlen Tarbell  | Foundational Magic | 1927 | |
-| **The Phantom of the Card Table** | Edward McGuire | Card Magic | 1930 | |
-| **Effective Card Magic** | Bill Simon | Card Magic | 1952 | |
-| **The Art of Close-up Magic Volume 1** | Lewis Ganson | Close-up Magic | 1967 | |
-| **The Art of Close-up Magic Volume 2** | Lewis Ganson | Close-up Magic | 1969 | |
+| **The Magician's Handbook** | P.T. Selbit | General Magic | 1901 |  |
+| **Tarbell Course in Magic (Volume 7)** | Harlen Tarbell | Foundational Magic | 1927 |  |
+| **Tarbell Course in Magic (Volume 8)** | Harlen Tarbell | Foundational Magic | 1927 |  |
+| **The Phantom of the Card Table** | Edward McGuire | Card Magic | 1930 |  |
+| **Effective Card Magic** | Bill Simon | Card Magic | 1952 |  |
+| **The Art of Close-up Magic Volume 1** | Lewis Ganson | Close-up Magic | 1967 |  |
+| **The Art of Close-up Magic Volume 2** | Lewis Ganson | Close-up Magic | 1969 |  |
 | **Learn Magic: The Magician's Basic Tricks Explained Step-by-step in 20 Simple Lessons** | Henry Hay | General Magic | 1976 | A beginner's guide to foundational magic and sleights. |
-| **The Doc and His Deck** | Jacob Taub | Card Magic | 1976 | |
-| **Revelations** | Dai Vernon | Card Magic | 1984 | |
-| **The Vernon Chronicles -- Volume 1 -- The Lost Inner Secrets** | Dai Vernon | Card Magic | 1987 | |
-| **The Vernon Chronicles -- Volume 3 -- Further Lost Inner Secrets** | Dai Vernon | Card Magic | 1989 | |
-| **Stewart James in Print: The First Fifty Years** | Stewart James | Card Magic | 1989 | |
+| **The Doc and His Deck** | Jacob Taub | Card Magic | 1976 |  |
+| **Revelations** | Dai Vernon | Card Magic | 1984 |  |
+| **The Vernon Chronicles -- Volume 1 -- The Lost Inner Secrets** | Dai Vernon | Card Magic | 1987 |  |
+| **The Vernon Chronicles -- Volume 3 -- Further Lost Inner Secrets** | Dai Vernon | Card Magic | 1989 |  |
+| **Stewart James in Print: The First Fifty Years** | Stewart James | Card Magic | 1989 |  |
 | **The Annotated Erdnase** | Darwin Ortiz | Card Manipulation | 1991 | Annotated study of The Expert at the Card Table. |
-| **Card File** | Jerry Mentzer | Card Magic | 1993 | |
+| **Card File** | Jerry Mentzer | Card Magic | 1993 |  |
 | **Semi-Automatic Card Tricks (Vol 6)** | Steve Beam | Self-Working | 1993 | High-IQ self-working magic. |
 | **Semi-Automatic Card Tricks (Vol 7)** | Steve Beam | Self-Working | 1993 | High-IQ self-working magic. |
 | **Semi-Automatic Card Tricks (Vol 8)** | Steve Beam | Self-Working | 1993 | High-IQ self-working magic. |
@@ -124,52 +124,52 @@ These are the books that I would like to add to my collection:
 | **Semi-Automatic Card Tricks (Vol 10)** | Steve Beam | Self-Working | 1993 | High-IQ self-working magic. |
 | **Semi-Automatic Card Tricks (Vol 11)** | Steve Beam | Self-Working | 1993 | High-IQ self-working magic. |
 | **Semi-Automatic Card Tricks (Vol 12)** | Steve Beam | Self-Working | 1993 | High-IQ self-working magic. |
-| **The Dai Vernon Book of Magic**| Lewis Ganson | Close-up Magic | 1994 | Foundational close-up and parlor sleight-of-hand routines. |
-| **Cardshark** | Darwin Ortiz | Card Magic | 1995 | |
-| **Ultimate Secrets of Card Magic** | Dai Vernon | Card Magic | 1995 | |
-| **21 Century Card Magic** | James Swain | Card Magic | 1999 | |
-| **Card File Two** | Jerry Mentzer | Card Magic | 2000 | |
-| **Pure Effect** | Darren Brown | Mentalism | 2000 | Practical techniques for making routines feel natural and captivating.|
+| **The Dai Vernon Book of Magic** | Lewis Ganson | Close-up Magic | 1994 | Foundational close-up and parlor sleight-of-hand routines. |
+| **Cardshark** | Darwin Ortiz | Card Magic | 1995 |  |
+| **Ultimate Secrets of Card Magic** | Dai Vernon | Card Magic | 1995 |  |
+| **21 Century Card Magic** | James Swain | Card Magic | 1999 |  |
+| **Card File Two** | Jerry Mentzer | Card Magic | 2000 |  |
+| **Pure Effect** | Darren Brown | Mentalism | 2000 | Practical techniques for making routines feel natural and captivating. |
 | **Shattering Illusions** | Jamy Ian Swiss | Magic Theory | 2002 | Essays on magic, ethics, history, and performance. |
-| **Scams & Fantasies with Cards** | Darwin Ortiz | Card Magic | 2002 | |
+| **Scams & Fantasies with Cards** | Darwin Ortiz | Card Magic | 2002 |  |
 | **The Book of Secrets: Lessons for Progressive Conjuring** | John Carney | General Magic | 2002 | Close-up and stage routines with other essays. |
-| **52 Memories** | Jack Parker | Card Magic | 2007 | |
-| **Scripting Magic Volume 1** | Pete McCabe | Magic show scripting | 2007 | |
+| **52 Memories** | Jack Parker | Card Magic | 2007 |  |
+| **Scripting Magic Volume 1** | Pete McCabe | Magic show scripting | 2007 |  |
 | **Revelation** | Dai Vernon | Card Manipulation | 2008 | Annotated study of The Expert at the Card Table. |
-| **The Magic of Fred Robinson** | Peter Duffie | Card Magic | 2009 | |
-| **Del Ray: America's Foremost** | John Moehring | Card Magic | 2010 | |
-| **Devious Standards** | Jamy Ian Swiss | Magic Theory | 2011 | Essays on routine construction and performance standards.|
-| **Lessons in Card Mastery** | Darwin Ortiz | Card Magic | 2012 | |
-| **Scripting Magic Volume 2** | Pete McCabe | Magic show scripting | 2017 | |
-| **Less is More** | Benjamin Earl | Card Magic | 2017 | |
+| **The Magic of Fred Robinson** | Peter Duffie | Card Magic | 2009 |  |
+| **Del Ray: America's Foremost** | John Moehring | Card Magic | 2010 |  |
+| **Devious Standards** | Jamy Ian Swiss | Magic Theory | 2011 | Essays on routine construction and performance standards. |
+| **Lessons in Card Mastery** | Darwin Ortiz | Card Magic | 2012 |  |
+| **Scripting Magic Volume 2** | Pete McCabe | Magic show scripting | 2017 |  |
+| **Less is More** | Benjamin Earl | Card Magic | 2017 |  |
 | **Preserving Mystery** | Jamy Ian Swiss | Magic Theory | 2017 | Essays on sleight study, repetoire, and history. |
-| **Pure Imagination** | John Campbell | Card Magic | 2018 | |
+| **Pure Imagination** | John Campbell | Card Magic | 2018 |  |
 | **Repertoire** | Asi Wind | General Magic | 2018 | Refined sleight-of-hand, memorized deck work and stage mentalism. |
-| **Gambling Sleight of Hand Volume 1** | Steve Forte | Card Magic | 2020 | |
-| **Gambling Sleight of Hand Volume 2** | Steve Forte | Card Magic | 2020 | |
+| **Gambling Sleight of Hand Volume 1** | Steve Forte | Card Magic | 2020 |  |
+| **Gambling Sleight of Hand Volume 2** | Steve Forte | Card Magic | 2020 |  |
 | **The Conjurer's Conundrum** | Jamy Ian Swiss | Magic & Skepticism | 2020 | Essays on magic, science, and skepticism. |
 | **Encore** | John Graham | Card Magic | 2021 | 18-minute multiple selection act. |
 | **Before We Begin** | John Graham | Pre-show Work | 2021 | Pre-show work, psychological framing, and audience management. |
-| **52 Explorations** | Jack Parker | Card Magic | 2022 | |
-| **David Roth's Expert Coin Magic** | Richard Kaufman | 2022 | Definitive guide to modern sleight-of-hand coin magic. |
+| **52 Explorations** | Jack Parker | Card Magic | 2022 |  |
+| **David Roth's Expert Coin Magic** | Richard Kaufman | Coin Magic | 2022 | Definitive guide to modern sleight-of-hand coin magic. |
 | **Magic Between Friends** | Asi Wind & John Graham | Close-up Magic | 2023 | Blends close-up and parlor magic with performance philosophy. |
-| **Mentalissimo** | John Bannon | Mentalism Card Magic | 2023 | |
-| **High Caliber** | John Bannon | Mentalism Card Magic | 2023 | |
-| **Subtle Card Creations of Nick Trost (Vol 1)** | Nick Trost | Card Magic | 2023 | |
-| **Subtle Card Creations of Nick Trost (Vol 2)** | Nick Trost | Card Magic | 2023 | |
-| **Subtle Card Creations of Nick Trost (Vol 3)** | Nick Trost | Card Magic | 2023 | |
-| **Subtle Card Creations of Nick Trost (Vol 4)** | Nick Trost | Card Magic | 2023 | |
-| **Subtle Card Creations of Nick Trost (Vol 5)** | Nick Trost | Card Magic | 2023 | |
-| **Subtle Card Creations of Nick Trost (Vol 6)** | Nick Trost | Card Magic | 2023 | |
-| **13 Steps to Mentalism** | Corinda | Mentalism | 2023 | |
+| **Mentalissimo** | John Bannon | Mentalism Card Magic | 2023 |  |
+| **High Caliber** | John Bannon | Mentalism Card Magic | 2023 |  |
+| **Subtle Card Creations of Nick Trost (Vol 1)** | Nick Trost | Card Magic | 2023 |  |
+| **Subtle Card Creations of Nick Trost (Vol 2)** | Nick Trost | Card Magic | 2023 |  |
+| **Subtle Card Creations of Nick Trost (Vol 3)** | Nick Trost | Card Magic | 2023 |  |
+| **Subtle Card Creations of Nick Trost (Vol 4)** | Nick Trost | Card Magic | 2023 |  |
+| **Subtle Card Creations of Nick Trost (Vol 5)** | Nick Trost | Card Magic | 2023 |  |
+| **Subtle Card Creations of Nick Trost (Vol 6)** | Nick Trost | Card Magic | 2023 |  |
+| **13 Steps to Mentalism** | Corinda | Mentalism | 2023 |  |
 | **The Definitive Sankey: Volume 1** | Andi Gladwin and Joshua Jay | Close-up Magic | 2023 | Comprehensive anthology of practical close-up magic. |
 | **The Definitive Sankey: Volume 2** | Andi Gladwin and Joshua Jay | Close-up Magic | 2023 | Comprehensive anthology of practical close-up magic. |
 | **The Definitive Sankey: Volume 3** | Andi Gladwin and Joshua Jay | Close-up Magic | 2023 | Comprehensive anthology of practical close-up magic. |
 | **Repertoire II** | Asi Wind | General Magic | 2025 | Refined sleight-of-hand, memorized deck work and stage mentalism. |
-| **The Principles of Destruction** | Ben Seidman | Magic show construction | 2025 | |
+| **The Principles of Destruction** | Ben Seidman | Magic show construction | 2025 |  |
 | **Second Wind** | Asi Wind | Classic Magic | 2025 | Takes classic, self-working beginner tricks and layers them with modern twists. |
-| **Marlo's Magazines (6 Volume Set)** | Ed Marlo | Card magic routines, moves, and sleights | 2025 | |
-| **More Drawing Room Deceptions** | Guy Hollingworth | Card Magic | 2026 | |
+| **Marlo's Magazines (6 Volume Set)** | Ed Marlo | Card magic routines, moves, and sleights | 2025 |  |
+| **More Drawing Room Deceptions** | Guy Hollingworth | Card Magic | 2026 |  |
 | **Strolling For Dollars** | Jason Bird | Magic Business | 2026 | Making money with magic. |
 
 ---

@@ -1,18 +1,20 @@
-#### layout: default
+---
+layout: default
 title: Letters from Juan (Vol 1) -- The Secrets of ... Juan Tamariz
 author: Juan Tamariz
 year: 2023
 category: Psychology
+---
 
-#### Letters from Juan (Vol 1) -- The Secrets of ... Juan Tamariz
+# Letters from Juan (Vol 1) -- The Secrets of ... Juan Tamariz
 
 * **Author:** Juan Tamariz
 * **Published:** 2023
 * **Focus:** Psychology / Theory
 
-Direct lessons from the Master covering performance psychology, misdirection, and the deeper theory behind magical thinking. 
+Direct lessons from the Master covering performance psychology, misdirection, and the deeper theory behind magical thinking.
 
-#### Table of Contents & Routine Index
+## Table of Contents & Routine Index
 
 | Chapter / Section | Pages | Title / Routine | Description | Difficulty | Sleights Required | Tags |
 |---|---|---|---|---|---|---|
@@ -22,5 +24,4 @@ Direct lessons from the Master covering performance psychology, misdirection, an
 | **The Rainbow Knife (A Stand-up Knife Routine)** | 18–31 | **The Rainbow Knife (A Stand-up Knife Routine)** |  |  |  | card magic |
 | **Pure Olive Oil and Water** | 32–41 | **Pure Olive Oil and Water** |  |  |  | card magic |
 
-
-#### Personal Notes & Practice Log
+## Personal Notes & Practice Log
