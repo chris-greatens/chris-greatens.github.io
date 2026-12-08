@@ -102,7 +102,7 @@ A catalog of my study materials on sleight of hand, mentalism, and the theory of
 | **Magic: The Complete Course** | Joshua Jay | General Magic | 2008 | Modern introductory guide to general magic routines. |
 | **The Magic Way** | Juan Tamariz | Magic Theory | 2014 | Theoretical framework eliminating logical explanations for tricks. |
 | **Unexpected Agenda** | Roberto Giobbi | Magic Theory | 2012 | Daily calendar of magic theory and essays. |
-| **Game Chander** | Jason Ladayne | Card Magic | 2018 | Professional, hard-hitting card routines and gambling effects. |
+| **Game Changer** | Jason Ladayne | Card Magic | 2018 | Professional, hard-hitting card routines and gambling effects. |
 | **Confident Deceptions** | Jason Ladayne | Card Magic | 2013 | Technical card magic and realistic gambling demonstrations. |
 | **Strong Magic: Creative Showmanship for the Close-Up Magician** | Darwin Ortiz | Theory/Presentation | 1994 | Essential treatise on showmanship and dramatic structure. |
 | **Life, Death and Other Card Tricks** | Robert Neale | Card Magic | 2000 | Philosophical, story-driven card tricks exploring human themes. |
@@ -111,6 +111,26 @@ A catalog of my study materials on sleight of hand, mentalism, and the theory of
 | **Card College Lightest: Profession Card Magic without Sleight of Hand** | Roberto Giobbi | Card Magic | 2010 | Final collection of powerful non-sleight card routines. |
 | **The Boy Who Cried Magic** | Andi Gladwin | Close-up Magic | 2021 | Creative close-up routines, moves, and masterclass essays. |
 | **Piff the Magic Book -- Volume 1** | Piff the Magic Dragon (John van der Put) | Close-up Magic | 2023 | Hilarious professional routines and practical performance advice. |
+| **Deck-sterity** | Harry Lorane | Card Magic | 1967 | Practical card routines and sleight-of-hand techniques. |
+| **The Ultimate Guide to Magic** | Andi Gladwin & Joshua Jay | General Magic | 2023 | Accessible, locked beginner guide to essential tricks. |
+| **Gambling Scams: How They Work, How to Detect Them, How to Protect Yourself** | Darwin Ortiz | Gambling Cheating | 1984 | Comprehensive guide to detecting casino cheating methods. |
+| **How to Cheat Your Friends at Poker: The Wisdom of Dickie Richard** | Penn Jillette & Mickey Lynn | Gambling Cheating | 2005 | Irreverent guide to home game poker cheating. |
+| **Foolproof Card Tricks: For the Amateur Magician** | Karl Fulves | Card Magic | 2009 | Accessible, self-working card magic for all levels. |
+| **Charles Jordan's Best Card Tricks** | Karl Fulves | Card Magic | 1992 | Ingenious mathematical, subtle, and stacked card routines. |
+| **Self-Working Close-Up Card Magic: 56 Foolproof Tricks** | Karl Fulves | Card Magic | 1995 | Intimate, sleightless card tricks requiring zero sleights. |
+| **My Best Self-Working Card Tricks** | Karl Fulves | Card Magic | 2001 | Curated compilation of foolproof sleightless card routines. |
+| **Self-Working Mental Magic: 67 Foolproof Mind-Reading Tricks** | Karl Fulves | Mentalism | 1979 | Easy mind-reading effects requiring no physical sleights. |
+| **Self-Working Number Magic: 101 Amazing Math Tricks** | Karl Fulves | Math Tricks | 1983 | Mind-reading math curiosities, tricks, and puzzles. |
+| **Self-Working Rope Magic: 70 Foolproof Tricks** | Karl Fulves | Rope Magic | 1990 | Clever rope cuts, knots, and penetrations without sleights. |
+| **Self-Working Coin Magic: 92 Foolproof Tricks** | Karl Fulves | Coin Magic | 1989 | Simple coin vanishes, sleightless flourishes, and gimmicks. |
+| **Expert at the Card Table** | S.W. Erdnase | Card Magic | 1995 | Foundational manual on card cheating and sleight-of-hand. |
+| **Unconventional Magic** | Lewis Ganson | Close-up Magic | 1950 | Innovative close-up, parlor, and stage routines. |
+| **131 Magic Tricks for Amateurs** | Will Dexter | Close-up Magic | 1957 | Classic beginner magic routines using everyday household props. |
+| **84 Card Tricks: Explanation of the General Principles of Sleight of Hand** | Hugh Morris | Card Magic | 1936 | Vintage introductory manual of fundamental card sleights. |
+| **Magic Card Tricks Anyone Can Do** |  | Card Magic | 1916 | Card tricks and sleight-of-hand for experts. |
+| **Secret Agenda** | Roberto Giobbi | Close-up Magic | 2010 | Daily magic essays, gems, and tricks. |
+| **Hidden Agenda** | Roberto Giobbi | Close-up Magic | 2012 | Daily effects, switches, and magic reflections. |
+| **Standup Card Magic** | Roberto Giobbi | Card Magic | 2016 |  |
 
 # Books of my desire
 
