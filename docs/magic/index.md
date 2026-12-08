@@ -95,6 +95,22 @@ A catalog of my study materials on sleight of hand, mentalism, and the theory of
 | **Unexpected Card Book** | Ed Marlo | Card Magic | 2026 | Intermediate to advanced card magic and sleights -- Volume 0 of the Marlo Magazines. |
 | **Drawing Room Deceptions (Expanded Edition)** | Guy Hollingworth | Card Magic | 2026 | Highly technical, visually stunning sleight-of-hand card routines. |
 | **Dai Vernon's Select Secrets** | Dai Vernon | Close-up Magic | 2026 | Redesigned limited-edition reprint of Vernon's classic booklet. |
+| **Joshua Jay's Amazing Book of Cards: Tricks, Shuffles, Stunts & Hustles Plus Bets You Can't Lose** | Joshua Jay | Card Magic | 2010 | Comprehensive beginner guide to card magic and tricks. |
+| **Mark WIlson's Complete Cyclopedia in Magic: A Complete Course** | Mark Wilson | General Magic | 1993 | Essential handbook covering foundational illusions and sleights. |
+| **At the Card Table** | Darwin Ortiz | Card Magic | 1988 | Advanced gambling demonstrations and professional card routines. |
+| **Dai Vernon's Inner Card Trilogy** | Lewis Ganson | Card Magic | 1996 | Masterclass on foundational sleights and subtle card handling. |
+| **Magic: The Complete Course** | Joshua Jay | General Magic | 2008 | Modern introductory guide to general magic routines. |
+| **The Magic Way** | Juan Tamariz | Magic Theory | 2014 | Theoretical framework eliminating logical explanations for tricks. |
+| **Unexpected Agenda** | Roberto Giobbi | Magic Theory | 2012 | Daily calendar of magic theory and essays. |
+| **Game Chander** | Jason Ladayne | Card Magic | 2018 | Professional, hard-hitting card routines and gambling effects. |
+| **Confident Deceptions** | Jason Ladayne | Card Magic | 2013 | Technical card magic and realistic gambling demonstrations. |
+| **Strong Magic: Creative Showmanship for the Close-Up Magician** | Darwin Ortiz | Theory/Presentation | 1994 | Essential treatise on showmanship and dramatic structure. |
+| **Life, Death and Other Card Tricks** | Robert Neale | Card Magic | 2000 | Philosophical, story-driven card tricks exploring human themes. |
+| **Card College Light: Profession Card Magic without Sleight of Hand** | Roberto Giobbi | Card Magic | 2006 | rofessional, self-working card tricks grouped in routines. |
+| **Card College Lighter: Profession Card Magic without Sleight of Hand** | Roberto Giobbi | Card Magic | 2008 | More sleightless card magic with theatrical presentation. |
+| **Card College Lightest: Profession Card Magic without Sleight of Hand** | Roberto Giobbi | Card Magic | 2010 | Final collection of powerful non-sleight card routines. |
+| **The Boy Who Cried Magic** | Andi Gladwin | Close-up Magic | 2021 | Creative close-up routines, moves, and masterclass essays. |
+| **Piff the Magic Book -- Volume 1** | Piff the Magic Dragon (John van der Put) | Close-up Magic | 2023 | Hilarious professional routines and practical performance advice. |
 
 # Books of my desire
 
