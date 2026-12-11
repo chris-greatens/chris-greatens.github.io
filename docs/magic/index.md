@@ -42,7 +42,7 @@ A catalog of my study materials on sleight of hand, mentalism, and the theory of
 | **Self-Working Mental Magic** | Karl Fulves | Mentalism | 1979 | Mind-reading without the sleights. |
 | **Marlo without Tears** | Jon Racherbaumer | Card Magic | 1983 | Collection of Marlo's card magic that emphasizes subtlety, psychological cunning, and streamlined mechanics. |
 | **More Self-Working Card Tricks** | Karl Fulves | Self-Working | 1984 | Further no-sleight exploration. |
-| **M.I.N.T. (Vol 1)** | Edward Marlo | Card Magic | 1988 | Routines, techniques, and slights from The New Tops magazine. |
+| **M.I.N.T. (Vol 1)** | Ed Marlo | Card Magic | 1988 | Routines, techniques, and slights from The New Tops magazine. |
 | **Cruel Tricks for Dear Friends** | Penn & Teller | Comedy Magic | 1989 | Edgy, prank-style magic. |
 | **The Vernon Chronicles -- Volume 2 -- Most Lost Inner Secrets** | Dai Vernon | Card Magic | 1989 |  |
 | **The Vernon Chronicles -- Volume 4 -- He Fooled Houdini** | Dai Vernon | Card Magic | 1989 |  |
@@ -58,7 +58,7 @@ A catalog of my study materials on sleight of hand, mentalism, and the theory of
 | **Card College Vol. 3** | Roberto Giobbi | Card Magic | 1995 | The systematic modern curriculum. |
 | **Card College Vol. 4** | Roberto Giobbi | Card Magic | 1995 | The systematic modern curriculum. |
 | **Card College Vol. 5** | Roberto Giobbi | Card Magic | 1995 | The systematic modern curriculum. |
-| **M.I.N.T. (Vol 2)** | Edward Marlo | Card Magic | 1995 | Routines, techniques, and slights from The New Tops magazine. |
+| **M.I.N.T. (Vol 2)** | Ed Marlo | Card Magic | 1995 | Routines, techniques, and slights from The New Tops magazine. |
 | **Mark Wilson's Course in Magic** | Mark Wilson | General Magic | 1995 | The "Encyclopedia" of magic. |
 | **Miracles with Cards** | James Swain | Card Magic | 1996 |  |
 | **The Card Magic of Nick Trost** | Nick Trost | Card Magic | 1997 | Over 100 card magic tricks. |
@@ -128,9 +128,6 @@ A catalog of my study materials on sleight of hand, mentalism, and the theory of
 | **131 Magic Tricks for Amateurs** | Will Dexter | Close-up Magic | 1957 | Classic beginner magic routines using everyday household props. |
 | **84 Card Tricks: Explanation of the General Principles of Sleight of Hand** | Hugh Morris | Card Magic | 1936 | Vintage introductory manual of fundamental card sleights. |
 | **Magic Card Tricks Anyone Can Do** |  | Card Magic | 1916 | Card tricks and sleight-of-hand for experts. |
-| **Secret Agenda** | Roberto Giobbi | Close-up Magic | 2010 | Daily magic essays, gems, and tricks. |
-| **Hidden Agenda** | Roberto Giobbi | Close-up Magic | 2012 | Daily effects, switches, and magic reflections. |
-| **Standup Card Magic** | Roberto Giobbi | Card Magic | 2016 |  |
 
 # Books of my desire
 
@@ -207,6 +204,12 @@ These are the books that I would like to add to my collection:
 | **Marlo's Magazines (6 Volume Set)** | Ed Marlo | Card magic routines, moves, and sleights | 2025 |  |
 | **More Drawing Room Deceptions** | Guy Hollingworth | Card Magic | 2026 |  |
 | **Strolling For Dollars** | Jason Bird | Magic Business | 2026 | Making money with magic. |
+| **Secret Agenda** | Roberto Giobbi | Close-up Magic | 2010 | Daily magic essays, gems, and tricks. |
+| **Hidden Agenda** | Roberto Giobbi | Close-up Magic | 2012 | Daily effects, switches, and magic reflections. |
+| **Standup Card Magic** | Roberto Giobbi | Card Magic | 2016 |  |
+| **Magic of Ascanio (Vol 1): The Structural Conception of Magic** | Arturo de Ascanio | Magic Theory | 2005 | Focuses on magic theory, construction, and study habits |
+| **Magic of Ascanio (Vol 2): Studies of Card Magic** | Arturo de Ascanio | Card Magic | 2005 | Covers card magic creations, sleights, and routines. |
+| **Magic of Ascanio: More Studies of Card Magic (Vol 3)** | Arturo de Ascanio | Card Magic | 2008 | Features additional card creations, including routines from his FISM act |
 
 ---
 
