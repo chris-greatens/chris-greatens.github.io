@@ -10,6 +10,7 @@
 - Holiday Polka Dots Pink/Green
 - Holo Foil
 - Opening Day Foil
+- Purple Rainbow
 - Sandglitter
 - Silver Crackle Foil
 - Stars of MLB
@@ -44,6 +45,8 @@
 - [x] 117: NL Wins Leaders<br>
 ### Opening Day Foil
 - [x] 186: Quinn Priester<br>
+### Purple Rainbow
+- [x] 297: Caleb Durbin<br>
 ### Sandglitter
 - [x] 154: Christian Yelich Holiday Polka Dots Pink/Green<br>
 ### Silver Crackle Foil

@@ -210,6 +210,8 @@ These are the books that I would like to add to my collection:
 | **Magic of Ascanio (Vol 1): The Structural Conception of Magic** | Arturo de Ascanio | Magic Theory | 2005 | Focuses on magic theory, construction, and study habits |
 | **Magic of Ascanio (Vol 2): Studies of Card Magic** | Arturo de Ascanio | Card Magic | 2005 | Covers card magic creations, sleights, and routines. |
 | **Magic of Ascanio: More Studies of Card Magic (Vol 3)** | Arturo de Ascanio | Card Magic | 2008 | Features additional card creations, including routines from his FISM act |
+| **Expert Dice Magic: A Complete Course on Magic with Dice** | Gianfranco Preverino | Dice Magic | 2026 | Complete and systematic course in dice magic. |
+| **Calculated Thoughts** | Doug Dyment | Mentalism | 2021 | More than forty ready-to-perform mentalism routines |
 
 ---
 

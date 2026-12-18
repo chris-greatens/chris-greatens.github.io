@@ -1,6 +1,8 @@
 # Baseball - 2026 - Topps
 ## [Chrome](/collection/Baseball/2026/Topps/Chrome)
 ## [Chrome Black](/collection/Baseball/2026/Topps/Chrome Black)
+## [Chrome Update](/collection/Baseball/2026/Topps/Chrome Update)
+## [Cosmic Chrome](/collection/Baseball/2026/Topps/Cosmic Chrome)
 ## [Finest](/collection/Baseball/2026/Topps/Finest)
 ## [Heritage](/collection/Baseball/2026/Topps/Heritage)
 ## [Holiday](/collection/Baseball/2026/Topps/Holiday)

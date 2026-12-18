@@ -1,6 +1,6 @@
 # Jackson Chourio
 
-## Cards Owned: 66
+## Cards Owned: 68
 
 ## Card List
 
@@ -29,6 +29,7 @@
 2024 Topps Hobby Rip Night #22 Jackson Chourio<br>
 2024 Topps Holiday #H119 Jackson Chourio<br>
 2024 Topps Holiday - Holiday Tree #H119 Jackson Chourio<br>
+2024 Topps Holiday #H119 Jackson Chourio - Elf Hat<br>
 2024 Topps Now #37 Jackson Chourio<br>
 2024 Topps Series 2 #698 Jackson Chourio - Press Conference<br>
 2024 Topps Stadium Club - Power Packed #PP-28 Jackson Chourio<br>
@@ -61,6 +62,7 @@
 2025 Topps Update - 1990 Topps Baseball 35th Anniversary #U90-8 Jackson Chourio<br>
 2026 Bowman  - Power Chords #PC-4 Jackson Chourio<br>
 2026 Bowman  - Bowman Sterling #BST-1 Jackson Chourio<br>
+2026 Topps Cosmic Chrome - Stellar Stars #SS-7 Jackson Chourio<br>
 2026 Topps Finest - World's Finest #WF-26 Jackson Chourio World's Finest<br>
 2026 Topps Heritage #272 Jackson Chourio<br>
 2026 Topps Heritage - Chrome #272 Jackson Chourio<br>

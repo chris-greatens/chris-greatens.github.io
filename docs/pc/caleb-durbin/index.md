@@ -1,6 +1,6 @@
 # Caleb Durbin
 
-## Cards Owned: 15
+## Cards Owned: 16
 
 ## Card List
 
@@ -18,4 +18,5 @@
 2025 Topps Update #US59 Caleb Durbin<br>
 2026 Topps Chrome - Ink Strokes Blue #IS-CD Caleb Durbin (140/150) (Autographed)<br>
 2026 Topps Series One #297 Caleb Durbin<br>
+2026 Topps Series One - Purple Rainbow #297 Caleb Durbin (114/250)<br>
 2026 Topps Update Series #US73 Caleb Durbin<br>

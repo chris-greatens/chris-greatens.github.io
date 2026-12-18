@@ -1,6 +1,6 @@
 # Christian Yelich
 
-## Cards Owned: 445
+## Cards Owned: 448
 
 ## Card List
 
@@ -116,6 +116,7 @@
 2020 Topps Stadium Club Chrome - Beam Team Gold #BT-4 Christian Yelich (7/50)<br>
 2020 Topps Update #U-269 Christian Yelich - Collared shirt<br>
 2020 Topps Update #U-269 Christian Yelich<br>
+2020 Topps Update - Gold #U-269 Christian Yelich (917/2020)<br>
 2021 Bowman  #24 Christian Yelich<br>
 2021 Bowman Bowman's Best - Green Refractor #73 Christian Yelich (60/99)<br>
 2021 Bowman Bowman's Best - Atomic Refractor #73 Christian Yelich<br>
@@ -369,6 +370,7 @@
 2024 Topps Heritage - Chrome Blue Sparkle Refractor #369 Christian Yelich<br>
 2024 Topps Heritage - Chrome #369 Christian Yelich (473/999)<br>
 2024 Topps Heritage - Chrome Refractor #369 Christian Yelich (420/575)<br>
+2024 Topps Heritage - Chrome Silver Refractors #369 Christian Yelich (93/375)<br>
 2024 Topps Heritage Mini #369 Christian Yelich<br>
 2024 Topps Heritage Mini - White Border #369 Christian Yelich<br>
 2024 Topps Heritage Mini - Black Border #369 Christian Yelich (22/50)<br>
@@ -433,6 +435,7 @@
 2026 Topps Chrome - Chrome Rivals Away #RVA-24 Christian Yelich<br>
 2026 Topps Chrome - X-Fractors #15 Christian Yelich<br>
 2026 Topps Chrome Black - Purple Refractor #42 Christian Yelich (2/75)<br>
+2026 Topps Chrome Update - Past to Present #PTP-50 Christian Yelich / Paul Molitor<br>
 2026 Topps Finest #49 Christian Yelich<br>
 2026 Topps Heritage - Clubhouse Jersey #CCR-CY Christian Yelich Clubhouse Jersey<br>
 2026 Topps Heritage #332 Christian Yelich<br>

@@ -8,6 +8,7 @@
 - Chrome Blue Sparkle Refractor
 - Chrome Purple Refactor
 - Chrome Refractor
+- Chrome Silver Refractors
 - Green Border
 - New Age Performers
 - White Border
@@ -29,6 +30,8 @@
 ### Chrome Purple Refactor
 - [x] 369: Christian Yelich<br>
 ### Chrome Refractor
+- [x] 369: Christian Yelich<br>
+### Chrome Silver Refractors
 - [x] 369: Christian Yelich<br>
 ### Green Border
 - [x] 622: 2024 Rookie Outfielders<br>
