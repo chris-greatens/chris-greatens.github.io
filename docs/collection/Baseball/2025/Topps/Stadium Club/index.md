@@ -27,6 +27,7 @@
 - [x] 171: Christian Yelich<br>
 ### Red Foil
 - [x] 13: Logan Henderson<br>
+- [x] 142: Caleb Durbin<br>
 - [x] 171: Christian Yelich<br>
 ### Sepia
 - [x] 13: Logan Henderson<br>

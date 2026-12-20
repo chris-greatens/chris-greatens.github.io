@@ -1,6 +1,6 @@
 # Jackson Chourio
 
-## Cards Owned: 68
+## Cards Owned: 69
 
 ## Card List
 
@@ -31,6 +31,7 @@
 2024 Topps Holiday - Holiday Tree #H119 Jackson Chourio<br>
 2024 Topps Holiday #H119 Jackson Chourio - Elf Hat<br>
 2024 Topps Now #37 Jackson Chourio<br>
+2024 Topps Now #721 Jackson Chourio<br>
 2024 Topps Series 2 #698 Jackson Chourio - Press Conference<br>
 2024 Topps Stadium Club - Power Packed #PP-28 Jackson Chourio<br>
 2024 Topps Stadium Club - Special Forces #SF-4 Jackson Chourio<br>

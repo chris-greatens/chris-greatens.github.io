@@ -7,5 +7,7 @@
 
 ## Cards
 
+### No Subset
+- [x] 98: Sal Frelick<br>
 ### Chrome Refractors
 - [x] 43: Christian Yelich<br>

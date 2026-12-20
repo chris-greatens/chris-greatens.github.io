@@ -3,6 +3,7 @@
 
 ## Subsets
 
+- Bowman Scouts Top 100
 - Chrome Prospects
 - Mega Box Refractor
 - Prospects
@@ -12,6 +13,8 @@
 
 ### No Subset
 - [x] 70: William Contreras<br>
+### Bowman Scouts Top 100
+- [x] BTP-43: Jeferson Quero<br>
 ### Chrome Prospects
 - [x] BCP-38: Luis Pena<br>
 ### Mega Box Refractor

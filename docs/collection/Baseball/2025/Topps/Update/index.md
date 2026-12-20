@@ -8,6 +8,7 @@
 - Gold
 - Most Valuable
 - Pink Holo Foil
+- Rainbow Foil
 - Sandglitter
 
 ## Cards
@@ -27,5 +28,7 @@
 - [x] MV-10: Christian Yelich Most Valuable<br>
 ### Pink Holo Foil
 - [x] US233: Crew Missiles<br>
+### Rainbow Foil
+- [x] US59: Caleb Durbin<br>
 ### Sandglitter
 - [x] US170: Caleb Durbin<br>

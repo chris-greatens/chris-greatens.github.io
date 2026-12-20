@@ -5,6 +5,7 @@
 
 - Creators Autographs Blue
 - Finest Autographs
+- Refractors
 
 ## Cards
 
@@ -16,3 +17,5 @@
 - [x] CAV-PL: Prince Fielder<br>
 ### Finest Autographs
 - [x] FA-SF: Sal Frelick<br>
+### Refractors
+- [x] 80: Caleb Durbin<br>

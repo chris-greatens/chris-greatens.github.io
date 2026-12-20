@@ -6,6 +6,7 @@
 - Bowman Scouts Top 100
 - Modern Prospects
 - Sights on September
+- Sights on September Mojo Refractors
 
 ## Cards
 
@@ -18,4 +19,6 @@
 - [x] MP-12: Jackson Chourio<br>
 ### Sights on September
 - [x] SOS-11: Jackson Chourio Sights on September<br>
+- [x] SOS-12: Sal Frelick<br>
+### Sights on September Mojo Refractors
 - [x] SOS-12: Sal Frelick<br>

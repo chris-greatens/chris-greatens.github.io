@@ -10,6 +10,8 @@
 
 ## Cards
 
+### No Subset
+- [x] 39: Sal Frelick<br>
 ### Chrome All-Etch
 - [x] CAE-20: Christian Yelich<br>
 ### Lightboard Logo Refractors
@@ -17,4 +19,5 @@
 ### Pink Refractors
 - [x] 253: Christian Yelich<br>
 ### Refractors
+- [x] 39: Sal Frelick<br>
 - [x] 253: Christian Yelich<br>
