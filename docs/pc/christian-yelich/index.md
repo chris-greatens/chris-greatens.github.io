@@ -1,6 +1,6 @@
 # Christian Yelich
 
-## Cards Owned: 448
+## Cards Owned: 449
 
 ## Card List
 
@@ -21,6 +21,7 @@
 2018 Topps Holiday - Metallic Snowflake #HMW51 Christian Yelich<br>
 2018 Topps Living #94 Christian Yelich<br>
 2018 Topps Stadium Club #136 Christian Yelich<br>
+2018 Topps Throwback Thursday #213 Christian Yelich<br>
 2018 Topps Update - Gold #US248 Christian Yelich (56/2018)<br>
 2018 Topps Update #US248 Christian Yelich<br>
 2018 Topps Update #US27 Christian Yelich<br>

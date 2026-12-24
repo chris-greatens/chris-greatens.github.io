@@ -4,6 +4,7 @@
 ## Subsets
 
 - Bowman Scouts Top 100
+- Bowman Spotlights
 - Modern Prospects
 - Sights on September
 - Sights on September Mojo Refractors
@@ -15,6 +16,8 @@
 ### Bowman Scouts Top 100
 - [x] BTP-1: Jackson Chourio<br>
 - [x] BTP-33: Sal Frelick<br>
+### Bowman Spotlights
+- [x] BS-11: Jackson Chourio<br>
 ### Modern Prospects
 - [x] MP-12: Jackson Chourio<br>
 ### Sights on September

@@ -128,6 +128,14 @@ A catalog of my study materials on sleight of hand, mentalism, and the theory of
 | **131 Magic Tricks for Amateurs** | Will Dexter | Close-up Magic | 1957 | Classic beginner magic routines using everyday household props. |
 | **84 Card Tricks: Explanation of the General Principles of Sleight of Hand** | Hugh Morris | Card Magic | 1936 | Vintage introductory manual of fundamental card sleights. |
 | **Magic Card Tricks Anyone Can Do** |  | Card Magic | 1916 | Card tricks and sleight-of-hand for experts. |
+| **Card Devilry** | J. K. Hartman | Card Magic | 2017 | Sixty clever impromptu, stacked, gaffed, and mental card routines. |
+| **The Partical System** | Joshua Jay | Card Magic | 2025 | Joshua's take on memorized deck magic. |
+| **Parlour Tricks: The Book** | Morgan & West | Parlor Magic | 2020 | Victorian time-travelers' full parlor show blueprint. |
+| **The Card Magic of Edward Brown** | Trevor Hall | Card Magic | 1973 | Routines, sleights, and theoretical lectures of British sleight-of-hand artist Edward Brown |
+| **Piff the Magic Book -- Volume 1** | Piff the Magic Dragon (John van der Put) | Close-up Magic | 2023 | Hilarious professional routines and practical performance advice. |
+| **The Nth Degree** | John Guastaferro | Card Magic | 2023 | Focusing on minor structural adjustments to make tricks into memorable routines. |
+| **One Degree** | John Guastaferro | Card Magic | 2010 | The core philosophy that small, intentional adjustments can dramatically increase the  impact of close-up card routines. |
+| **More Magic** | Professor Hoffman | General Magic | 1904 | Victorian parlor and stage conjuring sequel encyclopedia. |
 
 # Books of my desire
 
@@ -136,8 +144,8 @@ These are the books that I would like to add to my collection:
 | Title | Author | Type of Magic | Year | Notes |
 | :--- | :--- | :--- | :--- | :--- |
 | **The Magician's Handbook** | P.T. Selbit | General Magic | 1901 |  |
-| **Tarbell Course in Magic (Volume 7)** | Harlen Tarbell | Foundational Magic | 1927 |  |
-| **Tarbell Course in Magic (Volume 8)** | Harlen Tarbell | Foundational Magic | 1927 |  |
+| **Tarbell Course in Magic (Vol 7)** | Harlen Tarbell | Foundational Magic | 1927 |  |
+| **Tarbell Course in Magic (Vol 8)** | Harlen Tarbell | Foundational Magic | 1927 |  |
 | **The Phantom of the Card Table** | Edward McGuire | Card Magic | 1930 |  |
 | **Effective Card Magic** | Bill Simon | Card Magic | 1952 |  |
 | **The Art of Close-up Magic Volume 1** | Lewis Ganson | Close-up Magic | 1967 |  |

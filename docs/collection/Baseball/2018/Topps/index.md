@@ -7,4 +7,5 @@
 ## [Holiday](/collection/Baseball/2018/Topps/Holiday)
 ## [Living](/collection/Baseball/2018/Topps/Living)
 ## [Stadium Club](/collection/Baseball/2018/Topps/Stadium Club)
+## [Throwback Thursday](/collection/Baseball/2018/Topps/Throwback Thursday)
 ## [Update](/collection/Baseball/2018/Topps/Update)
